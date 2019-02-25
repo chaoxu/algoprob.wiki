@@ -4,6 +4,14 @@ Welcome to the algoprob wiki!
 I keep design notes here.
 
 
+Todo:
+
+- Populate the database
+- Citation support. Bibtex. So probably we have to move to pandoc? Or maybe we can still use python. (might need to change markdown engine)
+- data structure support.
+- Problems are just function types, with some amount of decorations. Algorithms are functions that satisfy the type (and of course solves the problem). I should learn type theory to encode everything in an even nicer way.
+- Maybe I should just learn Haskell and be super productive with it.
+
 Thoughts:
 
 The data for each problem has two layers
